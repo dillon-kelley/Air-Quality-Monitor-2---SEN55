@@ -9,7 +9,7 @@ Full write-up: [dskelley.com/aqm-v2.html](https://www.dskelley.com/aqm-v2.html)
 ## Files
 - `air-quality-monitor-2.yaml`: the ESPHome config
 - `secrets.example.yaml`: the values you need to supply
-- `case/`: printable case as 3MF files (assembled body, top and bottom)
+- `case/`: printable case as 3MF files (body, top and bottom)
 
 ## Parts
 - Sensirion SEN55
