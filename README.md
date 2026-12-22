@@ -33,3 +33,8 @@ Readings update every 5 minutes. Change `update_interval` for faster updates.
 
 ## Other versions
 [V1](https://github.com/dillon-kelley/Air-Quality-Sensor) · [V3](https://github.com/dillon-kelley/Air-Quality-Monitor-3---SEN66) · [Comparison](https://www.dskelley.com/aqm.html)
+
+## License
+Free to use, change and share for non-commercial purposes.
+- Code: [PolyForm Noncommercial 1.0.0](LICENSE.md)
+- Case files: [CC BY-NC-SA 4.0](case/LICENSE.txt)
